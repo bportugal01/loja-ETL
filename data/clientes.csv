@@ -1,0 +1,6 @@
+id_cliente,nome,email,nascimento,cidade,estado
+1,Ana Souza,ana@email.com,1990-05-12,São Paulo,SP
+2,Bruno Lima,bruno@email.com,1985-08-23,Rio de Janeiro,RJ
+3,Carla Mendes,carla@email.com,1995-03-15,Belo Horizonte,MG
+4,Diego Ferreira,diego@email.com,1988-11-30,Curitiba,PR
+5,Elisa Rocha,elisa@email.com,1992-07-07,Porto Alegre,RS

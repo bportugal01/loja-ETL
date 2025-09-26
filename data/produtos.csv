@@ -1,0 +1,6 @@
+id_produto,nome_produto,categoria,preco,estoque
+1,Camiseta Polo,Roupas,79.90,50
+2,Calça Jeans,Roupas,129.90,30
+3,Tênis Esportivo,Calçados,249.90,20
+4,Jaqueta Jeans,Roupas,199.90,15
+5,Boné Aba Reta,Acessórios,59.90,40

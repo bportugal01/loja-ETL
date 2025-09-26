@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>ETL Loja de Roupas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>ETL - Loja de Roupas</h1>
+
+    <!-- Uploads -->
+    <section class="card">
+      <h2>Upload de Arquivos CSV</h2>
+      <form id="formClientes" class="upload-form">
+        <label>Clientes:</label>
+        <input type="file" id="csvClientes" accept=".csv">
+        <button type="submit">Enviar</button>
+      </form>
+      <form id="formProdutos" class="upload-form">
+        <label>Produtos:</label>
+        <input type="file" id="csvProdutos" accept=".csv">
+        <button type="submit">Enviar</button>
+      </form>
+      <form id="formVendas" class="upload-form">
+        <label>Vendas:</label>
+        <input type="file" id="csvVendas" accept=".csv">
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <!-- ETL -->
+    <section class="card">
+      <h2>Executar ETL</h2>
+      <div class="etl-buttons">
+        <button onclick="runETL('dims')">Carregar Dimensões</button>
+        <button onclick="runETL('fact')">Carregar Fato</button>
+      </div>
+    </section>
+
+    <!-- Visualização -->
+    <section class="card">
+      <h2>Visualizar Dados</h2>
+      <div class="view-controls">
+        <select id="tabelas">
+          <option value="stg_clientes">Staging Clientes</option>
+          <option value="stg_produtos">Staging Produtos</option>
+          <option value="stg_vendas">Staging Vendas</option>
+          <option value="dim_cliente">Dim Cliente</option>
+          <option value="dim_produto">Dim Produto</option>
+          <option value="fato_venda">Fato Venda</option>
+        </select>
+        <button onclick="fetchData()">Ver Dados</button>
+      </div>
+      <div class="table-container">
+        <table id="tabelaDados"></table>
+      </div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
